@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorador de Universidades en Línea</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Explorador de Universidades en Línea</h1>
+    <p class="subtitulo">Consulta programas, requisitos y ubicación de universidades.</p>
+
+<section class="buscador">
+    <input type="text" id="inputBusqueda" placeholder="Buscar universidad...">
+    
+    <select id="filtroCategoria">
+        <option value="todas">Todas</option>
+        <option value="publica">Públicas</option>
+        <option value="privada">Privadas</option>
+    </select>
+</section>
+
+<!-- BOTONES NUEVOS -->
+<div class="botones-filtro">
+    <button onclick="filtroRapido('publica')">Ver Públicas</button>
+    <button onclick="filtroRapido('privada')">Ver Privadas</button>
+    <button onclick="filtroRapido('todas')">Ver Todas</button>
+</div>
+
+<a href="2index.html"><button>Comenzar a registrarse</button></a>
+
+</header>
+
+<main>
+<section class="contenedor-universidades">
+
+<!-- UNIVERSIDAD 1 -->
+<article class="tarjeta" data-nombre="unam" data-categoria="publica">
+<h2>UNAM</h2>
+<img src="unamlogo.jpeg" class="logo">
+<img src="unamcampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Pública</p>
+<p><strong>Programas:</strong> Medicina, Ingeniería, Derecho</p>
+<iframe src="https://maps.google.com/maps?q=UNAM&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- UNIVERSIDAD 2 -->
+<article class="tarjeta" data-nombre="ipn" data-categoria="publica">
+<h2>IPN</h2>
+<img src="ipnlogo.jpeg" class="logo">
+<img src="ipncampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Pública</p>
+<p><strong>Programas:</strong> Ingeniería, Ciencias Exactas</p>
+<iframe src="https://maps.google.com/maps?q=IPN&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- UNIVERSIDAD 3 -->
+<article class="tarjeta" data-nombre="uady" data-categoria="publica">
+<h2>UADY</h2>
+<img src="uadylogo.jpeg" class="logo">
+<img src="uadycampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Pública</p>
+<p><strong>Programas:</strong> Arquitectura, Psicología</p>
+<iframe src="https://maps.google.com/maps?q=UADY&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- UNIVERSIDAD 4 -->
+<article class="tarjeta" data-nombre="itesm" data-categoria="privada">
+<h2>ITESM</h2>
+<img src="tecmontelogo.jpeg" class="logo">
+<img src="tecmontecampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Privada</p>
+<p><strong>Programas:</strong> Negocios, Ingeniería</p>
+<iframe src="https://maps.google.com/maps?q=ITESM&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- 5 -->
+<article class="tarjeta" data-nombre="uvm" data-categoria="privada">
+<h2>UVM</h2>
+<img src="uvmlogo.jpeg" class="logo">
+<img src="uvmcampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Privada</p>
+<p><strong>Programas:</strong> Diseño, Administración</p>
+<iframe src="https://maps.google.com/maps?q=UVM&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- 6 -->
+<article class="tarjeta" data-nombre="buap" data-categoria="publica">
+<h2>BUAP</h2>
+<img src="buaplogo.jpeg" class="logo">
+<img src="buapcampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Pública</p>
+<p><strong>Programas:</strong> Derecho, Medicina</p>
+<iframe src="https://maps.google.com/maps?q=BUAP&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- 7 -->
+<article class="tarjeta" data-nombre="uanl" data-categoria="publica">
+<h2>UANL</h2>
+<img src="uanllogo.png" class="logo">
+<img src="uanlcampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Pública</p>
+<p><strong>Programas:</strong> Ingeniería, Economía</p>
+<iframe src="https://maps.google.com/maps?q=UANL&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- 8 -->
+<article class="tarjeta" data-nombre="uaem" data-categoria="publica">
+<h2>UAEM</h2>
+<img src="uaemlogo.png" class="logo">
+<img src="uaemcampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Pública</p>
+<p><strong>Programas:</strong> Biología, Arquitectura</p>
+<iframe src="https://maps.google.com/maps?q=UAEM&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- 9 -->
+<article class="tarjeta" data-nombre="udg" data-categoria="publica">
+<h2>UDG</h2>
+<img src="udglogo.png" class="logo">
+<img src="udgcampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Pública</p>
+<p><strong>Programas:</strong> Comunicación, Medicina</p>
+<iframe src="https://maps.google.com/maps?q=UDG&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- 10 -->
+<article class="tarjeta" data-nombre="la salle" data-categoria="privada">
+<h2>La Salle</h2>
+<img src="sallelogo.jpeg" class="logo">
+<img src="sallecampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Privada</p>
+<p><strong>Programas:</strong> Derecho, Arquitectura</p>
+<iframe src="https://maps.google.com/maps?q=La+Salle&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- 11 -->
+<article class="tarjeta" data-nombre="anahuac" data-categoria="privada">
+<h2>Anáhuac</h2>
+<img src="analogo.png" class="logo">
+<img src="anacampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Privada</p>
+<p><strong>Programas:</strong> Negocios, Ingeniería</p>
+<iframe src="https://maps.google.com/maps?q=Anahuac&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+<!-- 12 -->
+<article class="tarjeta" data-nombre="up" data-categoria="privada">
+<h2>UP</h2>
+<img src="uplogo.png" class="logo">
+<img src="upcampus.jpeg" class="campus">
+<p><strong>Categoría:</strong> Privada</p>
+<p><strong>Programas:</strong> Derecho, Administración</p>
+<iframe src="https://maps.google.com/maps?q=Universidad+Panamericana&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</article>
+
+</section>
+</main>
+
+<script src="js/buscador.js"></script>
+
+</body>
+</html>
